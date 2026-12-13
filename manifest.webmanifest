@@ -1,0 +1,18 @@
+{
+  "name": "Kamu İlan Radarı",
+  "short_name": "Kamu Radarı",
+  "description": "Kişisel KPSS ve Kamu Personeli Alım Takip Platformu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
